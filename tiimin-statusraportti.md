@@ -12,10 +12,12 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 * Onko onnistumisia
 
+-Roolitus suoritettu
+
 ## Ongelmia
 
 * Onko ongelmia
-
+-
 ## Esteitä
 
 *Totaalisia esteitä
