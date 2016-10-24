@@ -10,14 +10,14 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ## Edistymisiä
 
-* Onko onnistumisia
-
--Roolitus suoritettu
+Roolitus suoritettu
 
 ## Ongelmia
 
 * Onko ongelmia
--
+
+Yhteisen ajan löytäminen tiimipalaverille vaatimusmäärittelyjen perkaamista varten
+(viikon kertausharjoitus, kasvu open)
 ## Esteitä
 
 *Totaalisia esteitä
