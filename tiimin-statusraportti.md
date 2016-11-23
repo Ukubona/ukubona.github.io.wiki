@@ -1,3 +1,11 @@
+# Vko 47
+---------------------------
+
+
+
+Vko 46
+--------------------------
+
 ### Statusraportti
 
 NDA tehty, userstoryjen teko aloitettu
