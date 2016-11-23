@@ -1,6 +1,7 @@
 # Vko 47
 ---------------------------
-
+### Statusraportti
+Kirjataan ylös tähän mennessä tehdyt tunnit.
 
 
 # Vko 46
