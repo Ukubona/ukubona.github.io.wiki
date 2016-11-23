@@ -22,10 +22,9 @@ Roolitus suoritettu
 
 ## Ongelmia
 
-* Onko ongelmia
 
-Yhteisen ajan löytäminen tiimipalaverille vaatimusmäärittelyjen perkaamista varten
-(viikon kertausharjoitus, kasvu open)
+
+
 ## Esteitä
 
 *Totaalisia esteitä
