@@ -2,6 +2,7 @@
 ---------------------------
 ### Statusraportti
 Kirjataan ylös tähän mennessä tehdyt tunnit.
+Luotiin tuntiseurantasivu 
 
 
 # Vko 46
