@@ -27,7 +27,7 @@ Roolitus suoritettu
 
 ## Esteitä
 
-*Totaalisia esteitä
+
 
 # Katselmoinnit
 
@@ -47,7 +47,7 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksyi | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Salassapitosopimus | tarvitaanko? |  ||
+| Salassapitosopimus | Tehty |  ||
 | Esiprojektisuunnitelma | tarvitaanko?  |  ||
 | Esivaatimusmäärittely | | ||
 | Projektisuunnitelma   | ||
