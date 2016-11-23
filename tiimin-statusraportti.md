@@ -36,11 +36,11 @@ Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksytty pvm | Hyväksynyt | Vastuullinen (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
-| Työskentelytilat | Missä tilassa ryhmä toimii? | x.y.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
-| Työkalut ja koneet | Millä välineillä työskennellään? | Ohjaaja + Tiimi ||
-| Versiohallinta + lähdekoodi | Tiimillä on selvyys minne tuotos tallennetaan | ||
-| Tehtävien hallinta | Miten työnjakoa hoidetaan |||
-| Kommunikaatio toimeksiantalle | | ||
+| Työskentelytilat | 406.2 | x.y.2016 | Ohjaaja + Tiimi  | Tiimin vetäjä |
+| Työkalut ja koneet | Android studio, Trello, Slack | Ohjaaja + Tiimi ||
+| Versiohallinta + lähdekoodi | Gitlab| ||
+| Tehtävien hallinta | Trello |||
+| Kommunikaatio toimeksiantalle | Whatsapp | ||
 
 
 ### Projektidokumentaatio
