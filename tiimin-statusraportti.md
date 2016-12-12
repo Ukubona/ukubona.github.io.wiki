@@ -3,10 +3,12 @@
 ### Statusraportti
 Ei edistystä 
 
-||VIESTI NARSULLE|| Mitä voimme tehdä vielä ennen sprint 1:stä?
-
 Asiakkaan asiakas kysyi mahdollisuutta windows phone version.
 Tiimi sanoi ettei tule näillä resurssaeilla (eikä kannata)
+
+
+||VIESTI NARSULLE|| Mitä voimme tehdä vielä ennen sprint 1:stä?
+
 
 # Vko 48
 ---------------------------
