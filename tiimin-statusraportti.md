@@ -7,6 +7,7 @@ Tiimi sanoi ettei tule näillä resurssaeilla (eikä kannata)
 
 # Tiimin yleistilanne
 Aktiivista idlausta. Moraali hyvä
+
 Mitähän voisi tehdä?
 
 
