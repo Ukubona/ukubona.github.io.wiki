@@ -13,16 +13,6 @@ Luotiin tuntiseurantasivu
 NDA tehty, userstoryjen teko aloitettu
 
 
-# Tiimin yleistilanne
-
-* Missä mennään yleisesti..
-
-## Edistymisiä
-
-Roolitus suoritettu
-
-## Ongelmia
-
 
 
 
