@@ -16,4 +16,4 @@ NDA tehty, userstoryjen teko aloitettu
 
 
 
-## Esteitä
+
