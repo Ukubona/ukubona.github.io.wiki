@@ -6,10 +6,14 @@ Suunniteltiin työpäiviä, miten porukalla on kursseja, selviää tällä viiko
 
 Määriteltiin tiimille säännöt (sääntö). Pitää olla ajoissa
 
+
 Startattiin Sprint 1
+
 Koodarit jatkavat suunnittelua
+
 Testaaja(t) pystyttävät test link ympäristöä
-Projekti liidi opiskelee scrumia (agile software development with scrum / Ken Schwaber & Mike Beedle 2001)
+
+Projekti liidi raportoi statuksen asiakkaalle ja opiskelee scrumia (agile software development with scrum / Ken Schwaber & Mike Beedle 2001)
  
 # Tiimin yleistilanne
 Hommat lähti hyvin käyntiin. Moraali hyvä
