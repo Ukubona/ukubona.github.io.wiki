@@ -3,6 +3,7 @@
 ### Statusraportti
 
 Suunniteltiin työpäiviä, miten porukalla on kursseja, selviää tällä viikolla.
+
 Määriteltiin tiimille säännöt (sääntö). Pitää olla ajoissa
 
 Startattiin Sprint 1
