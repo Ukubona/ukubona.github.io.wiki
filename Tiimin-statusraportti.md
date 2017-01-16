@@ -1,22 +1,19 @@
-# Vko 2
+# Vko 3
 ---------------------------
 ### Statusraportti
 
-Suunniteltiin työpäiviä, miten porukalla on kursseja, selviää tällä viikolla.
+Pidettiin Sprint view ja retrospective.
+Päätettiin tehdä toistaiseksi viikon sprinttejä
 
-Määriteltiin tiimille säännöt (sääntö). Pitää olla ajoissa
 
 
-Startattiin Sprint 1
+Startattiin Sprint 2
 
-Koodarit jatkavat suunnittelua
+Jaettiin sprintille kortit ja otettiin viikkotavoite.
 
-Testaaja(t) pystyttävät test link ympäristöä
-
-Projekti liidi raportoi statuksen asiakkaalle ja opiskelee scrumia (agile software development with scrum / Ken Schwaber & Mike Beedle 2001)
  
 # Tiimin yleistilanne
-Hommat lähti hyvin käyntiin. Moraali hyvä
+Paltsutus toimii ja työ edistyy. Ongelmia slack kommunikoinnissa. Palaverissa paikalla 3/5. Atro kipeä, Valtterista ei tietoa. Poissaolo vaikeuttaa suunnittelua. Tiimin moraali muuten hyvä
 
 
 # Edistymisiä
