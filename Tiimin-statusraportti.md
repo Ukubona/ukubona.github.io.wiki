@@ -1,19 +1,29 @@
-# Vko 3
+# Vko 4
 ---------------------------
 ### Statusraportti
 
 Pidettiin Sprint view ja retrospective.
-Päätettiin tehdä toistaiseksi viikon sprinttejä
+Seuraava sprintti on kahden päivän mittainen, jotta saadaan tekemisen tahti päälle.
+Sprint reviewissä osallistujia 3/5
 
 
+Startattiin Sprint 3
 
-Startattiin Sprint 2
-
-Jaettiin sprintille kortit ja otettiin viikkotavoite.
+Jaettiin sprintille kortit, uusi palaveri keskiviikkona
 
  
 # Tiimin yleistilanne
-Paltsutus toimii ja työ edistyy. Ongelmia slack kommunikoinnissa. Palaverissa paikalla 3/5. Atro kipeä, Valtterista ei tietoa. Poissaolo vaikeuttaa suunnittelua. Tiimin moraali muuten hyvä
+Palaverit nähdään hyvänä. Alla kopio retrospectivestä
+
+Työtavat: Porukka samassa paikassa tekemässä voisi tehostaa osallistumispanosta
+
+Ryhmäsynergia: Neppailua, saisi olla lisää sitoutumista, silloin kun kaikki on paikalla, homma eteenee. 
+
+Toimii: Palaverit toimii niitten osalta ketkä ovat paikalla. Saa sovittua asioita, kokonaiskuva selkenee
+
+Kehitetään: Tapaamisiin kaikki paikalle. Edellispäivänä kuitattava muistutus -Pylvinen laittaa
+Säännöllisiä miittejä. Dailyihin Pylvinen paikalle. Viikkoaikataulutus. Sprinttipalaveri keskiviikkona 25.klo 11
+
 
 
 # Edistymisiä
@@ -22,7 +32,7 @@ Paltsutus toimii ja työ edistyy. Ongelmia slack kommunikoinnissa. Palaverissa p
 
 ## Ongelmia
 
-
+Sitoutuneisuus hommaan. Ratkaisuksi tarjotaan betonoituja työpäiviä, jolloin tiimiläiset ovat samassa tilassa tekemässä töitä. Työpäivä aloitetaan daylyllä, johon kaikilla on velvollisuus osallistua
 
 
 ## Esteitä
