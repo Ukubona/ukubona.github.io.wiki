@@ -1,3 +1,35 @@
+# Vko 3
+---------------------------
+### Statusraportti
+
+Pidettiin Sprint view ja retrospective.
+Päätettiin tehdä toistaiseksi viikon sprinttejä
+
+
+
+Startattiin Sprint 2
+
+Jaettiin sprintille kortit ja otettiin viikkotavoite.
+
+ 
+# Tiimin yleistilanne
+Paltsutus toimii ja työ edistyy. Ongelmia slack kommunikoinnissa. Palaverissa paikalla 3/5. Atro kipeä, Valtterista ei tietoa. Poissaolo vaikeuttaa suunnittelua. Tiimin moraali muuten hyvä
+
+
+# Edistymisiä
+ 
+
+
+## Ongelmia
+
+
+
+
+## Esteitä
+
+
+
+
 # Vko 2
 ---------------------------
 ### Statusraportti
