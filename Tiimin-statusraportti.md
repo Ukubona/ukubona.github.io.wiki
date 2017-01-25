@@ -1,3 +1,36 @@
+# Vko 4 2.0
+# Vko 4
+---------------------------
+### Statusraportti
+
+Maanantai-iltapäivällä Pasi kävi motivoimassa, Tiistaina pidettiin ensimmäinen yhteinen työpäivä. Vaikutus työtehoon ja moraaliin oli tuntuva.
+
+Keskiviikkona Pidettiin sprint palaveri, missä keskitettiin huomiota erityisesti että kaikilla on riittävästi hommaa.
+Maaliksi oettiin ensimmäisen version valmiiksi saanti. Sovittiin yhteiset työajat ja sitopuduttiin niitä noudattamaan.
+
+
+ 
+# Tiimin yleistilanne
+
+Homma lähti rullaamaan kun sovittiin yhteiset työajat ja että tehdään töitä fyysisesti samassa tilassa.
+
+
+# Scrum Retrospecive
+
+Työtavat: Yhteiset työajat Ma-Ti: 9-15 Ke: 10:30-15 vaadittava työaika viikottain 3x8h
+
+Ryhmäsynergia:  Tiistain työpäivä oli oikein hyvä. Samassa tilassa tekeminen toimii. “Lähityöskentely 5/5” koska maistuu salami. Kaikki oli sitoutuneita
+
+Toimii: Yhdessä työskentely. Työaika on hyvä
+
+Kehitetään:  Työn organisointi. Porukalle riittävästi hommia, kaikille tiedossa seuraavia. Selkeämpi focusointi tavoitetta kohti. Taitojen kehitys. -Voisi joku päivä yhdessä katsoa continous integration -järjestelmän pystytystä. Testausta kehitettävä. Kehittäjä tekisi yksikkötestit, muu testaus testaajille. Pylvisen rooli selväksi, kirjan aikataulutus.
+
+
+# Edistymisiä
+ 
+Tekemisen meiningin tuntu on saavutettu
+
+
 # Vko 4
 ---------------------------
 ### Statusraportti
